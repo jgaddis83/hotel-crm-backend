@@ -1,0 +1,14 @@
+# Open your terminal, navigate to your project root (where /server is)
+cd path/to/your/hotel-crm
+
+# Initialize git & commit
+git init
+git add .
+git commit -m "Initial CRM backend"
+
+# Link to GitHub (replace with your actual GitHub URL)
+git remote add origin https://github.com/YOUR_USERNAME/hotel-crm-backend.git
+
+# Push code
+git branch -M main
+git push -u origin main
